@@ -1,0 +1,111 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header {
+    padding-top: 5px;
+}
+.logo {
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    float: left;
+    position: relative;
+    top:5px;
+    left: 10px;
+}
+
+.left-side {
+    position: relative;
+    top:7px;
+}
+
+.right-side {
+    float: right;
+    position: relative;
+    bottom: 5px;
+    right:14px;
+}
+
+.right-side a {
+    text-decoration: none;
+    color: black;
+    gap: 3px;
+}
+
+.title-of-web{
+    margin: 10px;
+    padding-top: 30px;
+
+}
+
+
+.blog {
+    background-color: rgb(166, 210, 247);
+    overflow: auto;
+    border-radius: 4px;
+    margin:25px;
+    padding:10px ;
+    gap: 10px;
+}
+
+.blog button {
+    margin-top: 5px;
+    background-color: rgb(32, 123, 241);
+    border-radius: 5px;
+    padding:3px;
+    cursor: pointer;
+    font-size: 15px;
+    position: relative;
+    bottom: 3px;
+}
+
+.blog .action-side {
+    float:right;
+    gap: 3px;
+    padding-top: 7px;
+}
+
+.blog .action-side span {
+    cursor:pointer;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+@media (min-width : 360px){
+    
+    .right-side  {
+        padding-top: 30px ;
+    }
+
+    .title-of-web {
+        padding-top: 50px;
+    }
+}
+
+@media (min-width : 217px){
+    
+    .right-side  {
+        padding-top: 30px ;
+    }
+
+    .title-of-web {
+        padding-top: 50px;
+    }
+}
+
+@media (max-width : 810px){
+    .right-side  {
+        float: right;
+    }
+
+    
+}
